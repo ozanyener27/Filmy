@@ -24,7 +24,7 @@ def get_filmy():
             zanry.append(film['zanr'])
 
 
-    return render_template('filmy.html', filmy=filtr_filmy, zanry=zanry)
+    return render_template('filmy.html', filmy=filtr_filmy, zanry=zanry, hledat=hledat, vybrany_zanr=zanr)
 
 
 if __name__ == '__main__':
